@@ -1,6 +1,9 @@
 const foo = 1;
 const bar = 2;
 
+/**
+ * Documentation
+ */
 const add = (a: number, b: number) => {
   return a + b;
 };
