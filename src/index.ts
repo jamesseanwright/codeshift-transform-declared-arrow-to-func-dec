@@ -50,6 +50,7 @@ const transform: Transform = (fileInfo, { jscodeshift }) =>
        * for functionDeclaration() to create
        * async functions :/ */
       declaration.async = async;
+      declaration.comments = n.value.comments;
 
       return declaration;
     })
